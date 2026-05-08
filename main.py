@@ -1,7 +1,8 @@
-# Name: Chiano Arcari
-# Date: May 10, 2026
-# Program: Mini Shopping Checkout
-
+"""
+Name: Chiano Arcari
+Date: May 10, 2026
+Program: Mini Shopping Checkout
+"""
 shoppingList = []          # global list
 taxRate = 0.13             # global variable
 itemsInCart = 1
