@@ -18,7 +18,7 @@ def addItems():            # procedure
             break
     while True:
         try:
-            shoppingList.append([itemName,(float(input(f"Enter the price of {itemName}: ")))])
+            shoppingList.append([itemName,float(input(f"Enter the price of {itemName}: "))])
             itemsInCart += 1
             break
         except ValueError:
@@ -31,7 +31,7 @@ def calculateTax(subtotal): # function
 
 def viewCart():
     for i in range(len(shoppingList)):
-        print(f"{i+1}. {shoppingList[i][0]}, ${shoppingList[i][1]}")
+        print(f"{i+1}. {shoppingList[i][0]}, ${shoppingList[i][1]:.2f}")
 
 def printReceipt(subtotal, tax, total): # procedure
     # print subtotal, tax, and total using f-strings
